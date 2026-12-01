@@ -102,3 +102,14 @@ O projeto deve conter pelo menos sete commits, incluindo um para cada fase, alé
 
 RUSSELL, S.; NORVIG, P. *Inteligência Artificial*. 3. ed. Rio de Janeiro: Elsevier, 2013. Capítulo 3: Resolução de problemas por meio de busca.
 
+### Por que o algoritmo A* encontra o melhor caminho?
+
+O algoritmo A* encontra o caminho de menor distância porque considera tanto a distância que já foi percorrida quanto uma estimativa da distância que ainda falta até o destino.
+
+A cada etapa, o algoritmo compara os caminhos disponíveis e escolhe primeiro aquele que apresenta o menor valor de f(n).
+
+Por exemplo, para sair de Arad e chegar a Bucareste, existem diferentes caminhos possíveis. O caminho que passa por Fagaras possui 450 km, enquanto o caminho que passa por Pitesti possui 418 km.
+
+O algoritmo não considera apenas qual cidade está mais próxima, mas também o custo estimado da viagem inteira.
+
+Como a estimativa utilizada não ultrapassa a distância real restante, o algoritmo consegue encontrar o caminho de menor custo neste mapa.
