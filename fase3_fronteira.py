@@ -48,12 +48,13 @@ print('Fronteira depois de expandir Arad (ordem de inserção):')
 for item in fronteira:
     print(' ', item)
 
-# print adicional para visualizar os nós que foram adicionados à fronteira.
-# nesse momento, são os três vizinhos de Arad.
+# print adicional para mostrar quantos nós estão na fronteira
 print()
-print('Fronteira depois de expandir Arad (ordem de inserção):')
+print('Quantidade de nós na fronteira:', len(fronteira))
+
+# mostra as cidades que podem ser exploradas
 for item in fronteira:
-    print(' ', item)
+    print('Cidade:', item[2], '| Custo estimado:', item[0], 'km')
 
 # ----- PASSO 5: ordenar a fronteira pelo f -----
 fronteira.sort(key=lambda no: no[0])
