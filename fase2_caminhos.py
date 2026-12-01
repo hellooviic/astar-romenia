@@ -64,15 +64,14 @@ print('Valores ao longo do caminho por Pitesti:')
 mostrar_g_h_f(por_pitesti)
 
 #prints adicionais para teste
-print()
-print('Caminho por Fagaras:', ' -> '.join(por_fagaras))
-print(' custo =', custo_do_caminho(por_fagaras), 'km')
-print()
-print('Caminho por Pitesti:', ' -> '.join(por_pitesti))
-print(' custo =', custo_do_caminho(por_pitesti), 'km')
 
-#prints extras:
 print()
-print('Valores ao longo do caminho por Fagaras:', por_fagaras)
+print('Comparação dos caminhos')
+print('Diferença de distância:', custo_do_caminho(por_fagaras) - custo_do_caminho(por_pitesti), 'km')
+
+# teste adicional para consultar o custo entre outras cidades
+print()
+print('Sibiu -> Rimnicu Vilcea:', custo_da_estrada('Sibiu', 'Rimnicu Vilcea'), 'km')
+print('Pitesti -> Bucharest:', custo_da_estrada('Pitesti', 'Bucharest'), 'km')
 
 
