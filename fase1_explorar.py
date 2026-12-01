@@ -17,7 +17,7 @@ print()
 print('Vizinhos de Arad:', vizinhos_arad)
 print('Tipo do valor:', type(vizinhos_arad))
 
-#print('Mapa Romenia:', mapa_romenia)
+print('Mapa Romenia:', mapa_romenia)
 
 #o código abaixo mostra como acessar os vizinhos de Arad e o custo da estrada até cada um deles, usando um for para percorrer a lista de tuplas
 
