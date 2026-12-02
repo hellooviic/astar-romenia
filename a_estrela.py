@@ -50,6 +50,8 @@ def busca_a_estrela(inicio, objetivo, grafo, heuristica, mostrar=True):
 
         # encerra a busca quando encontra a cidade de destino
         if cidade_atual == objetivo:
+            if mostrar:
+                print('Total de iterações:', iteracao)
             return caminho, g_atual
 
         # evita explorar novamente uma cidade que já foi explorada
